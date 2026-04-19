@@ -9,9 +9,9 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>ru.naumen</groupId>
-	<artifactId>JavaNaumen</artifactId>
+	<artifactId>moviesapp</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>JavaNaumen</name>
+	<name>MoviesAp</name>
 	<description>Project for Naumen Java course</description>
 	<url/>
 	<licenses>
